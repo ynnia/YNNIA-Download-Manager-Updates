@@ -1,0 +1,21 @@
+{
+ "version": "1.4.0",
+ "file": "YNNIA-Download-Manager-Setup-1.4.0.exe",
+ "sha256": "14d60fca9f822361f9645445f7acaba316679a6275c1551c333db5e8143b4bf3",
+ "notes": "تحديث تلقائي للتطبيق ولإضافة المتصفح، وواجهة الموبايل الجديدة",
+ "signature": "MEUCIHJrhzP9pclpwD3X6ztBGJu+9Vwj/noTOpORZWpJgfnQAiEA0Hr+VfiLg3q4NtiHv5bwz0TXCd2FFGbXIRjIsSr56xE=",
+ "parts": [
+  {
+   "path": "v1.4.0/setup.001",
+   "size": 47185920
+  },
+  {
+   "path": "v1.4.0/setup.002",
+   "size": 47185920
+  },
+  {
+   "path": "v1.4.0/setup.003",
+   "size": 35550626
+  }
+ ]
+}
