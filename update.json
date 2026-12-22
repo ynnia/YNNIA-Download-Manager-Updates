@@ -1,21 +1,22 @@
 {
- "version": "1.6.0",
- "file": "YNNIA-Download-Manager-Setup-1.6.0.exe",
- "sha256": "027dc46d51c7dde98d83382513a97f3c19a3c4bf3080c8025ce0d59aa496d5fe",
- "notes": "ربط أجهزتك: اربط كمبيوتراتك وموبايلاتك من «أجهزتي»، واطلب التحميل من جهاز على جهاز آخر",
- "signature": "MEUCIE6dVu3zq19P5/buh4VBdwP97gRY9GXmR/pHBzFkAJbVAiEAqog1MlbdCNu4CTMhPQ0thOu4n+LgfFuEK1rKyJuQW10=",
+ "version": "1.6.1",
+ "file": "YNNIA-Download-Manager-Setup-1.6.1.exe",
+ "sha256": "aa045863dd9bf9b1c2f4dfbc36c2f9290a4f9577b3b661a3bc78d0a5c0235350",
+ "notes": "إشعار واضح عند كل إصدار جديد: رقمه وما الجديد فيه\nالتحميل بضغطة منك مع نسبة مئوية، ثم يفتح برنامج التنصيب وحده\nإذا انقطع الإنترنت يكمل التحميل من حيث توقف",
+ "notesEn": "A clear notice for each new version: its number and what is new\nOne click downloads it with a percentage, then the setup opens by itself\nA cut connection continues from where it stopped",
+ "signature": "MEYCIQDNt+znmOEA83a0ZpCycaqAnfhrTLpmkdGeh/cDRX1g5gIhAPcv6vmOA46hBCCty23zURh7lFrjrmmJWoduypg9zPP6",
  "parts": [
   {
-   "path": "v1.6.0/setup.001",
+   "path": "v1.6.1/setup.001",
    "size": 47185920
   },
   {
-   "path": "v1.6.0/setup.002",
+   "path": "v1.6.1/setup.002",
    "size": 47185920
   },
   {
-   "path": "v1.6.0/setup.003",
-   "size": 35649164
+   "path": "v1.6.1/setup.003",
+   "size": 35652455
   }
  ]
 }
