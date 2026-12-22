@@ -1,21 +1,21 @@
 {
- "version": "1.5.0",
- "file": "YNNIA-Download-Manager-Setup-1.5.0.exe",
- "sha256": "9c1a7138a761b4dcf7994b6e0cc0ffcd28323c36e05ec3a804553a2b59eb78a2",
- "notes": "نظام اللايسنس: تفعيل بكود من 16 خانة لكل جهاز، وصفحة لايسنس في الإعدادات",
- "signature": "MEQCIAbUkM5l62ED1nPSQnojI1IR7UcVvWp0/1DjV6r/bE3aAiAdRGken19P4czoqE8xfFiChtaszfhbVrIjx0/Kan7/BA==",
+ "version": "1.6.0",
+ "file": "YNNIA-Download-Manager-Setup-1.6.0.exe",
+ "sha256": "027dc46d51c7dde98d83382513a97f3c19a3c4bf3080c8025ce0d59aa496d5fe",
+ "notes": "ربط أجهزتك: اربط كمبيوتراتك وموبايلاتك من «أجهزتي»، واطلب التحميل من جهاز على جهاز آخر",
+ "signature": "MEUCIE6dVu3zq19P5/buh4VBdwP97gRY9GXmR/pHBzFkAJbVAiEAqog1MlbdCNu4CTMhPQ0thOu4n+LgfFuEK1rKyJuQW10=",
  "parts": [
   {
-   "path": "v1.5.0/setup.001",
+   "path": "v1.6.0/setup.001",
    "size": 47185920
   },
   {
-   "path": "v1.5.0/setup.002",
+   "path": "v1.6.0/setup.002",
    "size": 47185920
   },
   {
-   "path": "v1.5.0/setup.003",
-   "size": 35552106
+   "path": "v1.6.0/setup.003",
+   "size": 35649164
   }
  ]
 }
