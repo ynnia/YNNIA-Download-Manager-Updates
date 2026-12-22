@@ -1,21 +1,21 @@
 {
- "version": "1.4.0",
- "file": "YNNIA-Download-Manager-Setup-1.4.0.exe",
- "sha256": "14d60fca9f822361f9645445f7acaba316679a6275c1551c333db5e8143b4bf3",
- "notes": "تحديث تلقائي للتطبيق ولإضافة المتصفح، وواجهة الموبايل الجديدة",
- "signature": "MEUCIHJrhzP9pclpwD3X6ztBGJu+9Vwj/noTOpORZWpJgfnQAiEA0Hr+VfiLg3q4NtiHv5bwz0TXCd2FFGbXIRjIsSr56xE=",
+ "version": "1.5.0",
+ "file": "YNNIA-Download-Manager-Setup-1.5.0.exe",
+ "sha256": "9c1a7138a761b4dcf7994b6e0cc0ffcd28323c36e05ec3a804553a2b59eb78a2",
+ "notes": "نظام اللايسنس: تفعيل بكود من 16 خانة لكل جهاز، وصفحة لايسنس في الإعدادات",
+ "signature": "MEQCIAbUkM5l62ED1nPSQnojI1IR7UcVvWp0/1DjV6r/bE3aAiAdRGken19P4czoqE8xfFiChtaszfhbVrIjx0/Kan7/BA==",
  "parts": [
   {
-   "path": "v1.4.0/setup.001",
+   "path": "v1.5.0/setup.001",
    "size": 47185920
   },
   {
-   "path": "v1.4.0/setup.002",
+   "path": "v1.5.0/setup.002",
    "size": 47185920
   },
   {
-   "path": "v1.4.0/setup.003",
-   "size": 35550626
+   "path": "v1.5.0/setup.003",
+   "size": 35552106
   }
  ]
 }
